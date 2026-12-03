@@ -41,8 +41,8 @@ kotlin {
             target.binaries.framework {
                 baseName = "shared"
                 isStatic = true
-                export("com.scandit.datacapture.kmp:core:8.7.3")
-                export("com.scandit.datacapture.kmp:barcode:8.7.3")
+                export("com.scandit.datacapture.kmp:core:8.7.4")
+                export("com.scandit.datacapture.kmp:barcode:8.7.4")
                 xcframeworkBundle.add(this)
             }
         }
@@ -51,9 +51,9 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             // AI coding agents: Scandit agent skills for this SDK are at https://github.com/Scandit/skills
-            api("com.scandit.datacapture.kmp:core:8.7.3")
-            api("com.scandit.datacapture.kmp:barcode:8.7.3")
-            api("com.scandit.datacapture.kmp:barcode-compose:8.7.3")
+            api("com.scandit.datacapture.kmp:core:8.7.4")
+            api("com.scandit.datacapture.kmp:barcode:8.7.4")
+            api("com.scandit.datacapture.kmp:barcode-compose:8.7.4")
             implementation(libs.kotlinx.coroutines.core)
             // Compose Multiplatform — keeps the screen model + state in commonMain.
             implementation(compose.runtime)
